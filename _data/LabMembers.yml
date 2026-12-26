@@ -275,17 +275,23 @@
   #years: "2026-"
   #nextPosition: ""
 
-# - name: Stella Zeng
-#   image: /img/members/NewMember.jpg
-#   altimage: /img/members/NewMember.jpg
-#   pronouns: she/her/hers
-#   position: Administrative Assistant
-#   email: stella.zeng (at) gladstone.ucsf.edu
-#   #scholar: 
-#   #twitter: 
-#   description: ""
-#   years: "2026-"
-#   nextPosition: ""
+- name: Stella Zeng
+  image: /img/members/StellaZeng.jpg
+  altimage: /img/members/StellaZeng.jpg
+  #pronouns: 
+  position: Administrative Assistant
+  email: stella.zeng (at) gladstone.ucsf.edu
+  #scholar: 
+  #twitter: 
+  description: "I was born in Guangzhou, China, and moved to the U.S. when I was six, growing up in the Bay Area. I studied Managerial
+  Economics at the University of California, Davis. Growing up, I dreamed of becoming a flight attendant because I wanted to travel
+  the world and discover new places. Although I eventually took a different path, my love for travel and exploring new places has
+  stayed with me. One of my favorite places I've visited is Hong Kong, which I love for its vibrant city life, beautiful skyline,
+  and unique blend of cultures. Prague and Vienna are at the top of my travel bucket list, as I'd love to wander their historic
+  streets, visit landmarks like Prague Castle and Schönbrunn Palace, and experience Vienna's café culture. In my free time, I enjoy
+  photography, exploring new matcha and coffee shops, and playing tennis with friends."
+  years: "2026-"
+  nextPosition: ""
 
 # - name: We are recruiting!
 #   image: /img/members/NewMember.jpg
